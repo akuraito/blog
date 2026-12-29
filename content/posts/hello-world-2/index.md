@@ -14,7 +14,7 @@ images: ["posts/hello-world-2/og.png"]
 
 - 一台 Android5.0 以上的手机
 - 一定的 Linux 基础
-- 实践过上一篇文章 [在手机上搭建 hexo 博客](/essay/hello-world/)
+- 实践过上一篇文章 [在手机上搭建 hexo 博客](../hello-world/)
 - 一定的英语水平
 - 一定的 百度 能力
 - 耐心<!--more-->
